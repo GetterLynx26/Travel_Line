@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Travel_Line | Travel & Wisata Premium</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="res/style.css">
+</head>
+<body>
+
+<nav>
+  <h1>Travel_Line</h1>
+
+  <!-- HAMBURGER -->
+  <div class="menu-toggle" id="menuToggle">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <ul id="navMenu">
+    <li><a href="home.html">Home</a></li>
+    <li><a href="about.html">Tentang</a></li>
+    <li><a href="destinasi.html">Destinasi</a></li>
+    <li><a href="paket.html">Paket</a></li>
+    <li><a href="kontak.html">Kontak</a></li>
+  </ul>
+</nav>
+
+
+<section id="home">
+  <div>
+    <h2>Eksplor Dunia dengan Kemewahan</h2>
+    <p>Perjalanan eksklusif ke destinasi terbaik dunia</p>
+    <a href="#packages" class="btn">Lihat Paket</a>
+  </div>
+</section>
+
+<section id="about">
+  <h2>Tentang Kami</h2>
+  <p>
+    LuxVoyage adalah layanan travel & wisata premium yang menghadirkan pengalaman
+    perjalanan mewah, personal, dan tak terlupakan ke berbagai destinasi ikonik dunia.
+  </p>
+</section>
+
+<section id="destinations">
+  <h2>Destinasi Favorit</h2>
+  <div class="cards">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" />
+      <div><h3>Bali</h3><p>Eksotisme tropis kelas dunia</p></div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad" />
+      <div><h3>Paris</h3><p>Kota romantis penuh sejarah</p></div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1518684079-3c830dcef090" />
+      <div><h3>Dubai</h3><p>Kemewahan modern Timur Tengah</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="packages">
+  <h2>Paket Wisata</h2>
+  <div class="cards">
+    <div class="package">Paket Luxury Asia – 7 Hari</div>
+    <div class="package">Paket Europe Royal – 10 Hari</div>
+    <div class="package">Paket Honeymoon Eksklusif</div>
+  </div>
+</section>
+
+<section id="testimonials">
+  <h2>Testimoni Klien</h2>
+  <p class="testimonial">"Perjalanan paling mewah dan nyaman yang pernah saya rasakan."</p>
+</section>
+
+<section id="contact">
+  <h2>Hubungi Kami</h2>
+  <p>Email: info@Travel_Line.com | Telp: +62 822 7235 0192</p>
+</section>
+
+<footer>
+  <p>© 2026 LuxVoyage. All Rights Reserved.</p>
+</footer>
+<script>
+  const toggle = document.getElementById('menuToggle');
+  const menu = document.getElementById('navMenu');
+
+  toggle.addEventListener('click', () => {
+    menu.classList.toggle('active');
+  });
+</script>
+</body>
+
+</html>
+
+

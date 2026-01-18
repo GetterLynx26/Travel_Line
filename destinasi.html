@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel_Line | Destinasi</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="res/style-destinasi.css">
+  <style>
+
+  </style>
+</head>
+<body>
+
+ <nav>
+  <h1>Travel_Line</h1>
+
+  <!-- HAMBURGER -->
+  <div class="menu-toggle" id="menuToggle">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <ul id="navMenu">
+    <li><a href="home.html">Home</a></li>
+    <li><a href="about.html">Tentang</a></li>
+    <li><a href="destinasi.html">Destinasi</a></li>
+    <li><a href="paket.html">Paket</a></li>
+    <li><a href="kontak.html">Kontak</a></li>
+  </ul>
+</nav>
+
+  <!-- HEADER -->
+  <section class="header">
+    <h2>Destinasi Premium</h2>
+  </section>
+
+  <!-- DESTINATIONS -->
+  <section class="destinations">
+    <h3>Eksplor Destinasi Favorit</h3>
+
+    <div class="grid">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Bali">
+        <div class="card-content">
+          <h4>Bali</h4>
+          <p>Keindahan tropis, budaya eksotis, dan resort mewah kelas dunia.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad" alt="Paris">
+        <div class="card-content">
+          <h4>Paris</h4>
+          <p>Kota romantis dengan sejarah, seni, dan kemewahan Eropa.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1518684079-3c830dcef090" alt="Dubai">
+        <div class="card-content">
+          <h4>Dubai</h4>
+          <p>Perpaduan kemewahan modern, arsitektur megah, dan wisata eksklusif.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf" alt="Tokyo">
+        <div class="card-content">
+          <h4>Tokyo</h4>
+          <p>Kombinasi teknologi modern dan budaya tradisional Jepang.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34" alt="Swiss">
+        <div class="card-content">
+          <h4>Swiss</h4>
+          <p>Pegunungan Alpen yang indah dengan pengalaman wisata kelas atas.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429" alt="Maldives">
+        <div class="card-content">
+          <h4>Maldives</h4>
+          <p>Surga tropis dengan vila terapung dan panorama laut eksklusif.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Travel_Line. Luxury Travel Destination</p>
+  </footer>
+<script>
+  const toggle = document.getElementById('menuToggle');
+  const menu = document.getElementById('navMenu');
+
+  toggle.addEventListener('click', () => {
+    menu.classList.toggle('active');
+  });
+</script>
+
+</body>
+</html>

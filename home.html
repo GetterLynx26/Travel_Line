@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel_Line | Luxury Travel & Wisata</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+     <link rel="stylesheet" href="res/style-home.css">
+
+</head>
+<body>
+
+  <!-- NAVBAR -->
+<nav>
+  <h1>Travel_Line</h1>
+
+  <!-- HAMBURGER -->
+  <div class="menu-toggle" id="menuToggle">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <ul id="navMenu">
+    <li><a href="home.html">Home</a></li>
+    <li><a href="about.html">Tentang</a></li>
+    <li><a href="destinasi.html">Destinasi</a></li>
+    <li><a href="paket.html">Paket</a></li>
+    <li><a href="kontak.html">Kontak</a></li>
+  </ul>
+</nav>
+
+
+  <!-- HERO -->
+  <section class="hero">
+    <div>
+      <h2>Luxury Journey Without Limits</h2>
+      <p>Travel_Line menghadirkan pengalaman wisata mewah, eksklusif, dan berkelas dunia</p>
+      <a href="paket.html" class="btn">Explore Package</a>
+    </div>
+  </section>
+
+  <!-- VALUE -->
+  <section class="value">
+    <div class="card">
+      <h3>Premium Destination</h3>
+      <p>Destinasi terbaik dunia yang dipilih khusus untuk perjalanan berkelas.</p>
+    </div>
+    <div class="card">
+      <h3>Personal Service</h3>
+      <p>Pelayanan eksklusif dan itinerary fleksibel sesuai keinginan Anda.</p>
+    </div>
+    <div class="card">
+      <h3>Luxury Experience</h3>
+      <p>Hotel bintang lima, transportasi nyaman, dan pengalaman tak terlupakan.</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Travel_Line. Luxury Travel & Wisata</p>
+  </footer>
+<script>
+  const toggle = document.getElementById('menuToggle');
+  const menu = document.getElementById('navMenu');
+
+  toggle.addEventListener('click', () => {
+    menu.classList.toggle('active');
+  });
+</script>
+
+</body>
+</html>
